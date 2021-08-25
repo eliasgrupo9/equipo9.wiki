@@ -6,5 +6,5 @@
 ### Además tenemos apartado donde podrás aprender a mezclar colores y otra donde podrás aplicar lo aprendido.
 ### Esto es Dibujarte un lugar donde jugaras con tu imaginación
 
-# Objetivo 
+ 
  
