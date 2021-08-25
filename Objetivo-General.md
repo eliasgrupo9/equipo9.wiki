@@ -1,2 +1,2 @@
-### alcanzar a las personas que desean aprender sobre este tema y enseñar concientizar sobre el arte. 
-### Que nuestros usuarios puedan alcanzar sus metas sobre las enseñanzas que le hemos dado en nuestra APP y que puedan dibujar con mas facilidad. 
+ alcanzar a las personas que desean aprender sobre este tema y enseñar concientizar sobre el arte. 
+ Que nuestros usuarios puedan alcanzar sus metas sobre las enseñanzas que le hemos dado en nuestra APP y que puedan dibujar con mas facilidad. 
