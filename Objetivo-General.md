@@ -1,2 +1,6 @@
- alcanzar a las personas que desean aprender sobre este tema y enseñar concientizar sobre el arte. 
- Que nuestros usuarios puedan alcanzar sus metas sobre las enseñanzas que le hemos dado en nuestra APP y que puedan dibujar con mas facilidad. 
+Desarrollar una “app” sobre dibujo , colores y  técnicas básicas sobre este para así fomentar este arte en la población.
+Familiarizar a las personas con el dibujo.
+Investigar adecuadamente los temas a tratar.
+Establecer el Alcance de la “app” para así evitar sobre cargas en los temas 
+Ser responsables sobre las fechas correspondientes de avances .
+Crear interfaces creativas y decoradas con su tema correspondiente.
