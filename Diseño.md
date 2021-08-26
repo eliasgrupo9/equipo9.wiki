@@ -10,4 +10,4 @@
 ![](https://user-images.githubusercontent.com/88780072/130807587-fd7a6413-3cc0-48c0-9d1d-8542144e1c4b.jpeg)
 
 # Mapa de navegacion
-![](https://user-images.githubusercontent.com/88780147/130810727-b9b15bd2-f200-4dc7-b916-1f2523f71cf9.png)
+![](https://github.com/eliasgrupo9/equipo9/issues/1)
